@@ -1,0 +1,26 @@
+
+.root {
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f2f5f9;
+}
+
+.label {
+    -fx-text-fill: #333333;
+}
+
+.button {
+    -fx-background-color: #2878c8;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 18px;
+}
+
+.text-field {
+    -fx-padding: 8px;
+}
+
+.combo-box {
+    -fx-pref-width: 250px;
+}
+
